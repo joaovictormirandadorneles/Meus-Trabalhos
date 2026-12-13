@@ -1,0 +1,93 @@
+Roteiro de Testes — Spider Movies (TP2 DIW)
+
+Siga este passo a passo antes de compactar o projeto para garantir que todas as funcionalidades estão operando sem erros.
+
+1. Preparação do Ambiente
+
+Abra o terminal na pasta raiz do projeto.
+
+Inicie o servidor JSON rodando:
+
+npm install
+npm start
+
+
+Verifique se a API está respondendo em http://localhost:3000/filmes.
+
+
+2. Testes Sem Login (Visitante)
+
+[ ] Menu Inicial: Apenas o botão Login e os links dos atores devem aparecer no topo , junto com o login.
+
+[ ] Carrossel de Destaques: Clique nas setas laterais (pretas) e confirme que os slides passam corretamente. Clique em um slide e veja se abre a página.
+
+[ ] Barra de Pesquisa: Digite "No Way" ou "Simbionte" no campo de busca e veja se filtra em tempo real. Apague o texto e confirme se todos os filmes voltam à tela.
+
+[ ] Gráficos: Clique em 📊 Estatísticas no topo e verifique se o gráfico de barras e o de pizza carregam dentro do modal.
+
+[ ] Tentativa de Favoritar Deslogado: Clique no coração (♡) de qualquer filme. O sistema deve exibir um alerta pedindo login .
+
+[ ] Bloqueio de Rota Admin: Tente acessar cadastro.html diretamente pela barra de endereços do navegador. O sistema deve bloquear o acesso e redirecionar para index.html.
+
+3. Testes de Cadastro e Login de Usuário Comum
+
+Na tela login.html, clique em Novo Usuário.
+
+Preencha os dados , caso queira usuarios ja prontos temos o usuario e o admin:
+    Usuario:
+        "login": "Usuario",
+        "senha": "123456",
+    Admin:
+        "login": "Joao",
+        "senha": "123456",
+
+
+[ ] Confira no arquivo db/db.json se o novo usuário foi salvo na coleção "usuarios".
+
+Faça login com a conta que você acabou de criar (peter / 123).
+
+[ ] O menu da Home deve esconder Login e mostrar ♥ Favoritos e Sair (o botão Cadastro deve continuar oculto, pois não é admin).
+
+[ ] Feche a aba do navegador, abra novamente o index.html e confirme que o usuário continua logado (via localStorage).
+
+4. Testes de Favoritos
+
+Ainda logado como usuário comum (Usuario):
+
+[ ] Na index.html, clique no coração (♡) de 2 filmes. O ícone deve mudar para vermelho preenchido (♥).
+
+[ ] Entre na página de detalhes (Filme.html) de um filme já favoritado e confirme que o botão aparece como ♥ Favoritado. Desmarque e marque novamente.
+
+[ ] Clique em ♥ Favoritos no menu superior para abrir favoritos.html.
+
+[ ] Confirme se apenas os filmes favoritados por esse usuário aparecem na lista.
+
+[ ] Clique em ♥ Remover em um deles e verifique se ele some da lista na hora e atualiza o db/db.json.
+
+5. Testes de Administrador (CRUD Completo)
+
+Clique em Sair no menu e confirme que voltou ao estado de visitante.
+
+Faça login com a conta de administrador:
+
+Usuário: admin
+
+Senha: 123
+
+Verifique se o botão Cadastro apareceu no menu superior e clique nele (cadastro.html).
+
+[ ] Inserir (POST): Preencha todos os campos de um filme teste (ex: ID teste-aranha), marque a opção de destaque e clique em Inserir. Confira se ele aparece na tabela abaixo.
+
+[ ] Alterar (PUT): Clique na linha do filme teste-aranha na tabela para carregar os dados no formulário, mude o título ou o ano e clique em Alterar.
+
+[ ] Conferir na Home: Volte para index.html e verifique se o filme cadastrado aparece na seção do ator escolhido e no carrossel.
+
+[ ] Excluir (DELETE): Volte em cadastro.html, clique na linha do filme teste-aranha e clique em Excluir. Confirme que ele foi removido da tabela e do db/db.json.
+
+6. Checklist Final Antes de Enviar no Canvas
+
+[ ] Seção do Autor: Confira na parte inferior da index.html se seu nome, curso, instituição e links estão preenchidos corretamente.
+
+[ ] Limpeza de Arquivos: Certifique-se de que o arquivo Filmes.css antigo foi removido e não há erros vermelhos no Console (F12).
+
+[ ] Compactação (.zip): Compacte apenas as pastas db/, public/ e os arquivos package.json e .gitignore .

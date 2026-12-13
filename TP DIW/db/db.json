@@ -1,0 +1,201 @@
+{
+  "atores": [
+    {
+      "id": "tom",
+      "nome": "Tom Holland",
+      "ordem": 1
+    },
+    {
+      "id": "andrew",
+      "nome": "Andrew Garfield",
+      "ordem": 2
+    },
+    {
+      "id": "tobey",
+      "nome": "Tobey Maguire",
+      "ordem": 3
+    }
+  ],
+  "filmes": [
+    {
+      "id": "homecoming",
+      "titulo": "Spider-Man: Homecoming",
+      "tituloBr": "Homem-Aranha: De Volta ao Lar",
+      "ano": 2017,
+      "ator": "tom",
+      "diretor": "Jon Watts",
+      "capa": "imgs/homem-aranha-de-volta-ao-lar.jpg",
+      "youtubeId": "rk-dF1lIbIg",
+      "inicio": 0,
+      "cor": "azul",
+      "bilheteria": 878.2,
+      "destaque": true,
+      "sinopse": "Depois de lutar ao lado dos Vingadores, o jovem Peter Parker volta à rotina do colégio no Queens, tentando provar a Tony Stark que está pronto para ser mais do que o amigo da vizinhança."
+    },
+    {
+      "id": "far-from-home",
+      "titulo": "Spider-Man: Far From Home",
+      "tituloBr": "Homem-Aranha: Longe de Casa",
+      "ano": 2019,
+      "ator": "tom",
+      "diretor": "Jon Watts",
+      "capa": "imgs/homem-aranha-longe-de-casa.jpg",
+      "youtubeId": "Nt9L1jCKGnE",
+      "inicio": 2,
+      "cor": "vermelha",
+      "bilheteria": 1130,
+      "destaque": false,
+      "sinopse": "Peter Parker só queria uma viagem de férias pela Europa com os amigos, mas Nick Fury tem outros planos."
+    },
+    {
+      "id": "no-way-home",
+      "titulo": "Spider-Man: No Way Home",
+      "tituloBr": "Homem-Aranha: Sem Volta Para Casa",
+      "ano": 2021,
+      "ator": "tom",
+      "diretor": "Jon Watts",
+      "capa": "imgs/homem-aranha-sem-volta-para-casa.jpg",
+      "youtubeId": "JfVOs4VSpmA",
+      "inicio": 5,
+      "cor": "azul",
+      "bilheteria": 1910,
+      "destaque": false,
+      "sinopse": "Com sua identidade revelada ao mundo, Peter pede ajuda ao Doutor Estranho para que todos esqueçam quem ele é."
+    },
+    {
+      "id": "brand-new-day",
+      "titulo": "Spider-Man: Brand New Day",
+      "tituloBr": "Homem-Aranha: Um Novo Dia",
+      "ano": 2026,
+      "ator": "tom",
+      "diretor": "Destin Daniel Cretton",
+      "capa": "imgs/homem-aranha-um-novo-dia.jpg",
+      "youtubeId": "62bIsvRcPv0",
+      "inicio": 0,
+      "cor": "vermelha",
+      "bilheteria": 2408,
+      "destaque": false,
+      "sinopse": "Esquecido por todos que conhecia, Peter Parker recomeça a vida sozinho em Nova York e se dedica em tempo integral a proteger a cidade."
+    },
+    {
+      "id": "amazing-spider-man",
+      "titulo": "The Amazing Spider-Man",
+      "tituloBr": "O Espetacular Homem-Aranha",
+      "ano": 2012,
+      "ator": "andrew",
+      "diretor": "Marc Webb",
+      "capa": "imgs/the-amazing-spider.jpg",
+      "youtubeId": "-tnxzJ0SSOw",
+      "inicio": 0,
+      "cor": "azul",
+      "bilheteria": 757.8,
+      "destaque": true,
+      "sinopse": "Abandonado pelos pais ainda criança, Peter Parker investiga o passado do pai e chega até o Dr. Curt Connors."
+    },
+    {
+      "id": "amazing-spider-man-2",
+      "titulo": "The Amazing Spider-Man 2",
+      "tituloBr": "O Espetacular Homem-Aranha 2: A Ameaça de Electro",
+      "ano": 2014,
+      "ator": "andrew",
+      "diretor": "Marc Webb",
+      "capa": "imgs/the-amazing-spider2.jpg",
+      "youtubeId": "DlM2CWNTQ84",
+      "inicio": 4,
+      "cor": "vermelha",
+      "bilheteria": 708.9,
+      "destaque": true,
+      "sinopse": "Dividido entre a promessa feita ao pai de Gwen Stacy e o amor por ela, Peter enfrenta a ascensão de Electro."
+    },
+    {
+      "id": "spider-man-2002",
+      "titulo": "Spider-Man",
+      "tituloBr": "Homem-Aranha",
+      "ano": 2002,
+      "ator": "tobey",
+      "diretor": "Sam Raimi",
+      "capa": "imgs/spider-tobey1.jpg",
+      "youtubeId": "P3uI5sLosKU",
+      "inicio": 0,
+      "cor": "azul",
+      "bilheteria": 825,
+      "destaque": false,
+      "sinopse": "O tímido estudante Peter Parker é picado por uma aranha geneticamente alterada e ganha habilidades extraordinárias."
+    },
+    {
+      "id": "spider-man-2",
+      "titulo": "Spider-Man 2",
+      "tituloBr": "Homem-Aranha 2",
+      "ano": 2004,
+      "ator": "tobey",
+      "diretor": "Sam Raimi",
+      "capa": "imgs/spider-tobey2.jpg",
+      "youtubeId": "1s9Yln0YwCw",
+      "inicio": 11,
+      "cor": "vermelha",
+      "bilheteria": 794.6,
+      "destaque": false,
+      "sinopse": "Sobrecarregado pela vida dupla, Peter começa a perder os poderes e pensa em abandonar o uniforme."
+    },
+    {
+      "id": "spider-man-3",
+      "titulo": "Spider-Man 3",
+      "tituloBr": "Homem-Aranha 3",
+      "ano": 2007,
+      "ator": "tobey",
+      "diretor": "Sam Raimi",
+      "capa": "imgs/spider-tobey3.jpg",
+      "youtubeId": "e5wUilOeOmg",
+      "inicio": 18,
+      "cor": "azul",
+      "bilheteria": 894.8,
+      "destaque": false,
+      "sinopse": "Um simbionte alienígena se une ao traje de Peter e desperta seu lado mais sombrio."
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "1",
+      "login": "Joao",
+      "senha": "123456",
+      "nome": "Administrador",
+      "email": "jvmd1311@gmail.com",
+      "admin": true
+    },
+    {
+      "id": "2",
+      "login": "Usuario",
+      "senha": "123456",
+      "nome": "UsuarioTeste",
+      "email": "Usuario@usuario.com",
+      "admin": false
+    }
+  ],
+  "favoritos": [
+    {
+      "usuarioId": "2",
+      "filmeId": "amazing-spider-man",
+      "id": 2
+    },
+    {
+      "usuarioId": "2",
+      "filmeId": "amazing-spider-man-2",
+      "id": 3
+    },
+    {
+      "usuarioId": "1",
+      "filmeId": "amazing-spider-man",
+      "id": 4
+    },
+    {
+      "usuarioId": "1",
+      "filmeId": "amazing-spider-man-2",
+      "id": 5
+    },
+    {
+      "usuarioId": "2",
+      "filmeId": "homecoming",
+      "id": 6
+    }
+  ]
+}

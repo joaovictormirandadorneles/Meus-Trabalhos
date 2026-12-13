@@ -1,0 +1,370 @@
+:root {
+    --azul: #2f6bff;
+    --vermelho: #e2232f;
+    --fundo: #0b0d12;
+    --card: #151925;
+    --texto-suave: #aab1c3;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background:
+        linear-gradient(rgb(11 13 18 / 88%), rgb(11 13 18 / 96%)),
+        url("../../imgs/fundoteia.jpg") center / cover fixed;
+    background-color: var(--fundo);
+    color: #fff;
+    font-family: "Inter", system-ui, sans-serif;
+}
+
+main {
+    flex: 1;
+}
+
+/* Navbar  */
+.navbar-aranha {
+    background: rgb(11 13 18 / 85%);
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid var(--vermelho);
+}
+
+.marca {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 1.6rem;
+    letter-spacing: 0.08em;
+    color: #fff;
+}
+
+.marca span {
+    color: var(--vermelho);
+    margin-left: 0.25rem;
+}
+
+.navbar-aranha .nav-link {
+    color: var(--texto-suave);
+    font-weight: 600;
+}
+
+.navbar-aranha .nav-link:hover {
+    color: #fff;
+}
+
+/* Heroi */
+.hero {
+    padding: 4rem 0 2.5rem;
+}
+
+.titulo {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: clamp(3rem, 10vw, 6.5rem);
+    letter-spacing: 0.08em;
+    line-height: 1;
+    margin-bottom: 0.75rem;
+    background: linear-gradient(90deg, #0066ff 25%, #ff1e2d 75%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.texto {
+    color: var(--texto-suave);
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+/*  Seções  */
+.secao-ator {
+    margin-top: 3rem;
+    scroll-margin-top: 90px;
+}
+
+.subtitulo {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 2.2rem;
+    letter-spacing: 0.05em;
+    margin-bottom: 1.5rem;
+}
+
+.subtitulo span {
+    color: var(--vermelho);
+}
+
+/* Card do filme */
+.card-filme {
+    background: var(--card);
+    border: 1px solid rgb(255 255 255 / 8%);
+    border-radius: 14px;
+    overflow: hidden;
+    color: #fff;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-filme:hover {
+    transform: translateY(-6px);
+}
+
+.card-filme.borda-azul:hover {
+    box-shadow: 0 12px 30px rgb(47 107 255 / 35%);
+}
+
+.card-filme.borda-vermelha:hover {
+    box-shadow: 0 12px 30px rgb(226 35 47 / 35%);
+}
+
+
+/* Pôster com zoom no hover */
+.poster {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    padding: 0;
+    border: 0;
+    background: #000;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.45s ease, filter 0.45s ease;
+}
+
+.poster:hover img,
+.poster:focus-visible img {
+    transform: scale(1.12);
+    filter: brightness(0.6);
+}
+
+.poster-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 70px;
+    height: 70px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--vermelho);
+    color: #fff;
+    box-shadow: 0 0 0 6px rgb(255 255 255 / 20%);
+    transform: translate(-50%, -50%) scale(0.6);
+    opacity: 0;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.poster-play svg {
+    margin-left: 4px;
+}
+
+.poster:hover .poster-play,
+.poster:focus-visible .poster-play {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.poster-ano {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: rgb(0 0 0 / 70%);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.card-filme .card-title {
+    font-weight: 700;
+}
+
+.titulo-br {
+    color: var(--texto-suave);
+    font-size: 0.85rem;
+    font-style: italic;
+}
+
+.sinopse {
+    color: #d3d7e2;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+/* Botões  */
+.btn-aranha {
+    background: var(--vermelho);
+    border-color: var(--vermelho);
+    color: #fff;
+    font-weight: 600;
+}
+
+.btn-aranha:hover,
+.btn-aranha:focus {
+    background: #ff0000;
+    border-color: #ff0011;
+    color: #fff;
+}
+.btn-aranha {
+    background-color: #ff0011 !important;
+    border-color: #ff0011 !important;
+    color: #fff !important;
+    font-weight: 600;
+}
+
+.btn-warning {
+    background-color: #0033ff !important;
+    border-color: #0033ff !important;
+    color: #000 !important;
+    font-weight: 600;
+}
+.btn-secondary {
+    background-color: #2c3244 !important;
+    border-color: #2c3244 !important;
+    color: #fff !important;
+    font-weight: 600;
+}
+
+/* Modal */
+.modal-aranha {
+    background: #000;
+    border: 2px solid var(--vermelho);
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.modal-aranha .modal-header {
+    background: var(--card);
+    border-bottom: 1px solid rgb(255 255 255 / 10%);
+}
+
+.modal-backdrop.show {
+    opacity: 0.85;
+}
+
+/* Página do filme */
+.fundo-filme {
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 420px;
+    background-size: cover;
+    background-position: center;
+    filter: blur(40px) brightness(0.35);
+    opacity: 0.8;
+    z-index: -1;
+    mask-image: linear-gradient(#000, transparent);
+}
+
+.poster-detalhe {
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgb(0 0 0 / 60%);
+}
+
+.poster-detalhe img {
+    width: 100%;
+    display: block;
+    transition: transform 0.45s ease;
+}
+
+.poster-detalhe:hover img {
+    transform: scale(1.08);
+}
+
+.titulo-filme {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    letter-spacing: 0.04em;
+    line-height: 1;
+    margin-bottom: 0.25rem;
+}
+
+.info-filme {
+    color: var(--texto-suave);
+}
+
+.info-filme strong {
+    color: #fff;
+}
+
+.info-filme .list-inline-item:not(:last-child) {
+    margin-right: 1.5rem;
+}
+
+.player {
+    border-radius: 14px;
+    overflow: hidden;
+    background: #000;
+    box-shadow: 0 20px 40px rgb(0 0 0 / 60%);
+}
+
+.player-capa {
+    padding: 0;
+    border: 0;
+    background: #000;
+    cursor: pointer;
+}
+
+.player-capa img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.7);
+    transition: filter 0.3s ease;
+}
+
+.player-capa:hover img {
+    filter: brightness(0.5);
+}
+
+.player-capa .poster-play {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+}
+
+.poster-play.grande {
+    width: 90px;
+    height: 90px;
+}
+
+.player-capa:hover .poster-play {
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+.sinopse-detalhe {
+    color: #d3d7e2;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    max-width: 70ch;
+}
+
+/* Rodapé  */
+.rodape {
+    margin-top: auto;
+    padding: 1.25rem 0;
+    border-top: 1px solid rgb(255 255 255 / 10%);
+    background: rgb(0 0 0 / 50%);
+    color: var(--texto-suave);
+    font-size: 0.9rem;
+}
+
+.autor {
+    color: var(--vermelho);
+    font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+}
+
+@media (hover: none) {
+    .poster .poster-play {
+        opacity: 0.9;
+        transform: translate(-50%, -50%) scale(0.8);
+    }
+}
